@@ -74,6 +74,8 @@ Los comentarios en español dentro del archivo explican cada bloque.
   - Capturas extra listas para usar si quieres cambiar alguna: `agentboard.jpg`, `mesaya-menu.jpg`,
     `agentboard-demo.gif`.
 - `public/favicon.svg` — icono de la pestaña.
+- `public/og-image.png` — imagen 1200×630 para la vista previa del enlace (Open Graph / Twitter).
+  Si cambias la URL del dominio, actualiza las metaetiquetas `og:url`, `og:image` y `twitter:image` en `index.html`.
 
 ---
 
@@ -85,6 +87,7 @@ portafolio/
 ├─ public/
 │  ├─ cv/                     # CV descargable
 │  ├─ projects/               # Capturas e imágenes de proyectos
+│  ├─ og-image.png            # Vista previa del enlace (1200×630)
 │  └─ favicon.svg
 ├─ src/
 │  ├─ data/portfolio.ts       # ★ Todo el contenido editable
