@@ -128,7 +128,7 @@ export const about = {
   paragraphs: [
     'Soy Gonzalo, estudiante de Ingeniería en Software en la ULEAM y desarrollador Full Stack con enfoque en productos completos: interfaces cuidadas, APIs robustas, tiempo real e IA aplicada.',
     'Disfruto convertir problemas reales en software mantenible. He construido desde un Kanban en tiempo real con servidores MCP para agentes de IA, hasta asistentes con RAG, apps móviles y herramientas CLI en Go.',
-    'Trabajo con agentes de programación (OpenCode, Antigravity) como copilotos: reviso cada cambio y lo valido con tipado, pruebas y CI antes de llevarlo a producción.',
+    'Trabajo con agentes de programación como copilotos: reviso cada cambio y lo valido con tipado, pruebas y CI antes de llevarlo a producción.',
   ],
   facts: [
     { label: 'Ubicación', value: 'Manta, Ecuador' },
