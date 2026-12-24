@@ -1,5 +1,7 @@
 # Portafolio — Gonzalo Delgado
 
+[**Demo en vivo**](https://portafolio-two-zeta-34.vercel.app) · [Repositorio](https://github.com/Alex-20KD/portafolio)
+
 Portafolio personal con estética de terminal / informática, animaciones y contenido editable como plantilla.
 Construido con **React 19 + TypeScript + Vite 8 + Tailwind CSS v4 + Motion (Framer Motion)**.
 
